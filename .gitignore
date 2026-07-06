@@ -1,0 +1,15 @@
+.pio
+.vscode/
+.tag-team/
+.agents/
+.codex/
+.git.empty-placeholder/
+
+include/secrets.h
+include/devices.h
+devices.json
+
+codex_readme.md
+preview/
+
+.DS_Store
